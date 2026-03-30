@@ -1,0 +1,80 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contenedor{
+    width: 90%;
+    margin:auto;
+    border: 1px solid;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid;
+    background-color: rgb(207, 212, 216);
+}
+.menu ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+.sub-encabezado{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    border: 1px solid;
+}
+.columna{
+    width: 50%;
+    border: 1px solid;
+    text-align: center;
+}
+
+.banner{
+    margin-top: 10px;
+    border: 1px solid;
+    text-align: center;
+    padding: 40px;
+}
+.botones{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.secciones{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    border: 1px solid;
+}
+
+.tarjeta{
+    width: 30%;
+    border: 1px solid;
+    text-align: center;
+}
+.caja{
+    height: 100px;
+    border: 1px solid;
+}
+
+.final{
+    margin-top: 10px;
+    border: 1px solid;
+    text-align: center;
+    background-color: rgb(207, 212, 216);
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    border: 1px solid;
+}
+.columna-footer{
+    width: 23%;
+    border: 1px solid;
+}
+
+
